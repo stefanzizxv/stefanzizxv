@@ -2,7 +2,7 @@
 
 Software Engineering student @ Sofia University "St. Kliment Ohridski"
 
-Deep Learning enthusiast.
+Deep Learning and FOSS enthusiast.
 
 **Languages**
 - Python
