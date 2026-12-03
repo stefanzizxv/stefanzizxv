@@ -14,6 +14,4 @@ Deep Learning and FOSS enthusiast.
 - Bash
 - Git
 
-Currently interested in machine learning, systems programming, and building efficient software.
-
 Contact me: stefanzizov@gmail.com
